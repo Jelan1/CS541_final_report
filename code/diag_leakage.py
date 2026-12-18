@@ -8,7 +8,7 @@ from pathlib import Path
 from sklearn.model_selection import GroupKFold
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "results" / "frozen_v2"
+OUT = ROOT / "data"
 
 F = pd.read_csv(OUT / "CORPUS_FROZEN_V2.csv")
 F = F[F.eligible_new.astype(bool) & F.fold.notna()].reset_index(drop=True)
@@ -81,5 +81,5 @@ for scheme, G in [("Murcko scaffold", G_scaf), ("canonical document", G_doc),
     print("%-22s %5d groups | direct paper overlap %5.1f%% | component overlap %5.1f%%"
           % (scheme, len(set(G)), 100*np.mean(direct_frac), 100*np.mean(component_frac)))
 
-pd.DataFrame(rows).to_csv(Path(__file__).with_name("LEAKAGE_DIAGNOSTIC.csv"), index=False)
+pd.DataFrame(rows).to_csv((ROOT / "output" / "LEAKAGE_DIAGNOSTIC.csv"), index=False)
 print("\nwrote LEAKAGE_DIAGNOSTIC.csv")

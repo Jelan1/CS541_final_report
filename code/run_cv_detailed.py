@@ -1,6 +1,6 @@
 """Re-run the frozen BASELINES experiment, keeping everything the figures need.
 
-Identical pipeline to results/frozen_v2/baselines.py (same seeds, same fold rule,
+Identical pipeline to data/baselines.py (same seeds, same fold rule,
 same ExtraTrees settings, same chemotype sample weights) but it also saves the
 out-of-fold score matrices and the per-seed metrics, which BASELINES.csv averages
 away. The printed headline AP must reproduce BASELINES.csv or the figures are
@@ -14,8 +14,9 @@ from sklearn.metrics import average_precision_score
 
 RDLogger.DisableLog("rdApp.*")
 ROOT = Path(__file__).resolve().parents[1]
-FRZ = ROOT / "results" / "frozen_v2"
-HERE = Path(__file__).parent
+FRZ = ROOT / "data"
+HERE = ROOT / "output"
+HERE.mkdir(exist_ok=True)
 NSEED, NFOLD = 12, 5
 rng = np.random.default_rng(0)
 

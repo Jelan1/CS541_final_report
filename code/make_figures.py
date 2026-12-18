@@ -20,9 +20,11 @@ from matplotlib.patches import Patch
 from pathlib import Path
 from sklearn.metrics import average_precision_score
 
-HERE = Path(__file__).parent
+ROOT = Path(__file__).resolve().parents[1]
+HERE = ROOT / "output"
+HERE.mkdir(exist_ok=True)
 FIG = HERE / "fig"; FIG.mkdir(exist_ok=True)
-FRZ = Path(__file__).resolve().parents[1] / "results" / "frozen_v2"
+FRZ = Path(__file__).resolve().parents[1] / "data"
 
 TEAL, ORANGE, LORANGE = "#0A8F84", "#A76311", "#E0A961"
 GRID, TRAIN, INK, INK2 = "#d8dadb", "#e7e9ea", "#191919", "#5c5c5c"

@@ -5,11 +5,11 @@ import numpy as np
 import pandas as pd
 
 root = Path(__file__).resolve().parents[1]
-data = pd.read_csv(root / "results/frozen_v2/CORPUS_FROZEN_V2.csv")
+data = pd.read_csv(root / "data/CORPUS_FROZEN_V2.csv")
 data = data[data.eligible_new.astype(bool) & data.fold.notna()].reset_index(drop=True)
 docs = [set(str(item).split("|")) for item in data.documents]
 conf = np.isin(data.confidence, ["confident_positive", "confident_negative"])
-z = np.load(root / "analysis/OOF_SCORES.npz")
+z = np.load(root / "output/OOF_SCORES.npz")
 
 for name, groups in [("scaffold", z["G_scaf"]), ("canonical", z["G_doc"]), ("component", z["G_comp"])]:
     fold_component_rates = []

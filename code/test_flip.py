@@ -7,7 +7,9 @@ import numpy as np, pandas as pd
 from pathlib import Path
 from sklearn.metrics import average_precision_score
 
-HERE = Path(__file__).parent
+ROOT = Path(__file__).resolve().parents[1]
+HERE = ROOT / "output"
+HERE.mkdir(exist_ok=True)
 Z = np.load(HERE / "OOF_SCORES.npz")
 y, conf = Z["y"], Z["conf"].astype(bool)
 G = {"Murcko scaffold": Z["G_scaf"], "canonical document (previous)": Z["G_doc"],

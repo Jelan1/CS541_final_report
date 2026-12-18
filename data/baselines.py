@@ -22,8 +22,8 @@ from sklearn.ensemble import ExtraTreesClassifier
 from sklearn.metrics import average_precision_score
 
 RDLogger.DisableLog("rdApp.*")
-ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "results" / "frozen_v2"
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "data"
 NSEED, NFOLD, NBOOT = 12, 5, 400
 rng = np.random.default_rng(0)
 
