@@ -1,0 +1,289 @@
+scheme,block,view,seed,AP
+canonical document (previous),physchem6,all eligible,0,0.26237356350278435
+canonical document (previous),physchem6,all eligible,1,0.25020888520123746
+canonical document (previous),physchem6,all eligible,2,0.1581361795072449
+canonical document (previous),physchem6,all eligible,3,0.22553580751137448
+canonical document (previous),physchem6,all eligible,4,0.20971301925386407
+canonical document (previous),physchem6,all eligible,5,0.24923986388040498
+canonical document (previous),physchem6,all eligible,6,0.21704375772361295
+canonical document (previous),physchem6,all eligible,7,0.20193640010607034
+canonical document (previous),physchem6,all eligible,8,0.22495204314715203
+canonical document (previous),physchem6,all eligible,9,0.25706628871454
+canonical document (previous),physchem6,all eligible,10,0.1937697568700519
+canonical document (previous),physchem6,all eligible,11,0.22431788192966748
+canonical document (previous),physchem6,confident only,0,0.15315901062396908
+canonical document (previous),physchem6,confident only,1,0.147145383335953
+canonical document (previous),physchem6,confident only,2,0.08559312058050725
+canonical document (previous),physchem6,confident only,3,0.11409686176380901
+canonical document (previous),physchem6,confident only,4,0.1249524044250919
+canonical document (previous),physchem6,confident only,5,0.1440623765560486
+canonical document (previous),physchem6,confident only,6,0.11857301067321092
+canonical document (previous),physchem6,confident only,7,0.09401085889102381
+canonical document (previous),physchem6,confident only,8,0.13682128051548936
+canonical document (previous),physchem6,confident only,9,0.14506956630394452
+canonical document (previous),physchem6,confident only,10,0.11387043101138887
+canonical document (previous),physchem6,confident only,11,0.12740759509797073
+canonical document (previous),ErG,all eligible,0,0.36448638085021573
+canonical document (previous),ErG,all eligible,1,0.36688370921399266
+canonical document (previous),ErG,all eligible,2,0.3662929739902142
+canonical document (previous),ErG,all eligible,3,0.3367250817387312
+canonical document (previous),ErG,all eligible,4,0.39511922631527496
+canonical document (previous),ErG,all eligible,5,0.33249821482717334
+canonical document (previous),ErG,all eligible,6,0.47368419805212963
+canonical document (previous),ErG,all eligible,7,0.3193787084875155
+canonical document (previous),ErG,all eligible,8,0.39928717169851385
+canonical document (previous),ErG,all eligible,9,0.38853007404630285
+canonical document (previous),ErG,all eligible,10,0.46342126867501626
+canonical document (previous),ErG,all eligible,11,0.3308820165341351
+canonical document (previous),ErG,confident only,0,0.26615909058845105
+canonical document (previous),ErG,confident only,1,0.24760515947617603
+canonical document (previous),ErG,confident only,2,0.27061277799638855
+canonical document (previous),ErG,confident only,3,0.21794537226918892
+canonical document (previous),ErG,confident only,4,0.3176527791519982
+canonical document (previous),ErG,confident only,5,0.2119507372582933
+canonical document (previous),ErG,confident only,6,0.3848848577871917
+canonical document (previous),ErG,confident only,7,0.19682585325288193
+canonical document (previous),ErG,confident only,8,0.3009747087294043
+canonical document (previous),ErG,confident only,9,0.27705091014692707
+canonical document (previous),ErG,confident only,10,0.38192236545193864
+canonical document (previous),ErG,confident only,11,0.23259181552783675
+canonical document (previous),ECFP4,all eligible,0,0.27777182573019604
+canonical document (previous),ECFP4,all eligible,1,0.46460805952308554
+canonical document (previous),ECFP4,all eligible,2,0.4449063812597267
+canonical document (previous),ECFP4,all eligible,3,0.40368784374367905
+canonical document (previous),ECFP4,all eligible,4,0.4109055326263906
+canonical document (previous),ECFP4,all eligible,5,0.43860268207436237
+canonical document (previous),ECFP4,all eligible,6,0.4227234210111143
+canonical document (previous),ECFP4,all eligible,7,0.3572534607177643
+canonical document (previous),ECFP4,all eligible,8,0.3672042082783969
+canonical document (previous),ECFP4,all eligible,9,0.37087940526464097
+canonical document (previous),ECFP4,all eligible,10,0.4706940566362373
+canonical document (previous),ECFP4,all eligible,11,0.3905296761181216
+canonical document (previous),ECFP4,confident only,0,0.181537600861565
+canonical document (previous),ECFP4,confident only,1,0.3375075327657452
+canonical document (previous),ECFP4,confident only,2,0.36624089526849274
+canonical document (previous),ECFP4,confident only,3,0.2696446261134591
+canonical document (previous),ECFP4,confident only,4,0.32363418057602356
+canonical document (previous),ECFP4,confident only,5,0.3148546833199003
+canonical document (previous),ECFP4,confident only,6,0.31437085545358734
+canonical document (previous),ECFP4,confident only,7,0.20936266013162314
+canonical document (previous),ECFP4,confident only,8,0.2755448037222955
+canonical document (previous),ECFP4,confident only,9,0.2460051126498113
+canonical document (previous),ECFP4,confident only,10,0.36959250517996534
+canonical document (previous),ECFP4,confident only,11,0.3018664856398689
+canonical document (previous),random,all eligible,0,0.13689504876785605
+canonical document (previous),random,all eligible,1,0.13049986213760473
+canonical document (previous),random,all eligible,2,0.15205619759230377
+canonical document (previous),random,all eligible,3,0.13888328244252715
+canonical document (previous),random,all eligible,4,0.1245944175465988
+canonical document (previous),random,all eligible,5,0.1311398640262127
+canonical document (previous),random,all eligible,6,0.12689469319253768
+canonical document (previous),random,all eligible,7,0.1482910457522203
+canonical document (previous),random,all eligible,8,0.12673127730506206
+canonical document (previous),random,all eligible,9,0.15626917835731474
+canonical document (previous),random,all eligible,10,0.13822267659299015
+canonical document (previous),random,all eligible,11,0.14425837206032152
+canonical document (previous),random,confident only,0,0.07184525032991881
+canonical document (previous),random,confident only,1,0.09043694180204029
+canonical document (previous),random,confident only,2,0.07432311791309129
+canonical document (previous),random,confident only,3,0.0644257285136039
+canonical document (previous),random,confident only,4,0.07020106107729918
+canonical document (previous),random,confident only,5,0.08646762563439031
+canonical document (previous),random,confident only,6,0.06872144401204186
+canonical document (previous),random,confident only,7,0.10163876162903969
+canonical document (previous),random,confident only,8,0.08066272143759572
+canonical document (previous),random,confident only,9,0.07907989184300426
+canonical document (previous),random,confident only,10,0.08856554194250667
+canonical document (previous),random,confident only,11,0.09663122649906022
+document component (leak-free),physchem6,all eligible,0,0.1534874688494547
+document component (leak-free),physchem6,all eligible,1,0.20447665654020192
+document component (leak-free),physchem6,all eligible,2,0.21484314022127451
+document component (leak-free),physchem6,all eligible,3,0.193910606267628
+document component (leak-free),physchem6,all eligible,4,0.2487383635711742
+document component (leak-free),physchem6,all eligible,5,0.20482022804873362
+document component (leak-free),physchem6,all eligible,6,0.2579151410688436
+document component (leak-free),physchem6,all eligible,7,0.190367083575897
+document component (leak-free),physchem6,all eligible,8,0.15264213678926802
+document component (leak-free),physchem6,all eligible,9,0.19350900688610612
+document component (leak-free),physchem6,all eligible,10,0.18174752603587657
+document component (leak-free),physchem6,all eligible,11,0.1790523593364131
+document component (leak-free),physchem6,confident only,0,0.07116955923312651
+document component (leak-free),physchem6,confident only,1,0.09637182646069077
+document component (leak-free),physchem6,confident only,2,0.10012293762255944
+document component (leak-free),physchem6,confident only,3,0.08864071709591437
+document component (leak-free),physchem6,confident only,4,0.12450230233153517
+document component (leak-free),physchem6,confident only,5,0.0986150470575563
+document component (leak-free),physchem6,confident only,6,0.14673444136740788
+document component (leak-free),physchem6,confident only,7,0.08810062207063432
+document component (leak-free),physchem6,confident only,8,0.07177847956866557
+document component (leak-free),physchem6,confident only,9,0.10290730028166206
+document component (leak-free),physchem6,confident only,10,0.09427422731216352
+document component (leak-free),physchem6,confident only,11,0.08899453050991168
+document component (leak-free),ErG,all eligible,0,0.40444673641143114
+document component (leak-free),ErG,all eligible,1,0.3893590836119191
+document component (leak-free),ErG,all eligible,2,0.4060961924998896
+document component (leak-free),ErG,all eligible,3,0.32569185121744737
+document component (leak-free),ErG,all eligible,4,0.45805691461543346
+document component (leak-free),ErG,all eligible,5,0.3636823532831761
+document component (leak-free),ErG,all eligible,6,0.419246576580753
+document component (leak-free),ErG,all eligible,7,0.39588148602125933
+document component (leak-free),ErG,all eligible,8,0.37427589849505283
+document component (leak-free),ErG,all eligible,9,0.3190864502459955
+document component (leak-free),ErG,all eligible,10,0.37320234174538075
+document component (leak-free),ErG,all eligible,11,0.39528508621480013
+document component (leak-free),ErG,confident only,0,0.28996088618759414
+document component (leak-free),ErG,confident only,1,0.29303843145497965
+document component (leak-free),ErG,confident only,2,0.29444059642663106
+document component (leak-free),ErG,confident only,3,0.21017122587180825
+document component (leak-free),ErG,confident only,4,0.3546376981502543
+document component (leak-free),ErG,confident only,5,0.24992479784320237
+document component (leak-free),ErG,confident only,6,0.31528435871286276
+document component (leak-free),ErG,confident only,7,0.2790053107194477
+document component (leak-free),ErG,confident only,8,0.2627227741798422
+document component (leak-free),ErG,confident only,9,0.20800483631955516
+document component (leak-free),ErG,confident only,10,0.2424459261747092
+document component (leak-free),ErG,confident only,11,0.3084490516661683
+document component (leak-free),ECFP4,all eligible,0,0.3746631773695836
+document component (leak-free),ECFP4,all eligible,1,0.33061005193874277
+document component (leak-free),ECFP4,all eligible,2,0.3089547092383594
+document component (leak-free),ECFP4,all eligible,3,0.3192561072679876
+document component (leak-free),ECFP4,all eligible,4,0.443707392921174
+document component (leak-free),ECFP4,all eligible,5,0.3905730928216994
+document component (leak-free),ECFP4,all eligible,6,0.3512530287259383
+document component (leak-free),ECFP4,all eligible,7,0.28918758557088914
+document component (leak-free),ECFP4,all eligible,8,0.39095721200547473
+document component (leak-free),ECFP4,all eligible,9,0.33134886767814914
+document component (leak-free),ECFP4,all eligible,10,0.5039318157589647
+document component (leak-free),ECFP4,all eligible,11,0.24522693894074563
+document component (leak-free),ECFP4,confident only,0,0.24907655257083489
+document component (leak-free),ECFP4,confident only,1,0.20624857777066888
+document component (leak-free),ECFP4,confident only,2,0.19617851039944442
+document component (leak-free),ECFP4,confident only,3,0.23089798755335572
+document component (leak-free),ECFP4,confident only,4,0.30796420472130426
+document component (leak-free),ECFP4,confident only,5,0.2796134505401307
+document component (leak-free),ECFP4,confident only,6,0.23639994119136193
+document component (leak-free),ECFP4,confident only,7,0.18692275091525562
+document component (leak-free),ECFP4,confident only,8,0.2931540920538335
+document component (leak-free),ECFP4,confident only,9,0.24540671567430072
+document component (leak-free),ECFP4,confident only,10,0.40905973720542904
+document component (leak-free),ECFP4,confident only,11,0.12474692979552099
+document component (leak-free),random,all eligible,0,0.13689504876785605
+document component (leak-free),random,all eligible,1,0.13049986213760473
+document component (leak-free),random,all eligible,2,0.15205619759230377
+document component (leak-free),random,all eligible,3,0.13888328244252715
+document component (leak-free),random,all eligible,4,0.1245944175465988
+document component (leak-free),random,all eligible,5,0.1311398640262127
+document component (leak-free),random,all eligible,6,0.12689469319253768
+document component (leak-free),random,all eligible,7,0.1482910457522203
+document component (leak-free),random,all eligible,8,0.12673127730506206
+document component (leak-free),random,all eligible,9,0.15626917835731474
+document component (leak-free),random,all eligible,10,0.13822267659299015
+document component (leak-free),random,all eligible,11,0.14425837206032152
+document component (leak-free),random,confident only,0,0.07184525032991881
+document component (leak-free),random,confident only,1,0.09043694180204029
+document component (leak-free),random,confident only,2,0.07432311791309129
+document component (leak-free),random,confident only,3,0.0644257285136039
+document component (leak-free),random,confident only,4,0.07020106107729918
+document component (leak-free),random,confident only,5,0.08646762563439031
+document component (leak-free),random,confident only,6,0.06872144401204186
+document component (leak-free),random,confident only,7,0.10163876162903969
+document component (leak-free),random,confident only,8,0.08066272143759572
+document component (leak-free),random,confident only,9,0.07907989184300426
+document component (leak-free),random,confident only,10,0.08856554194250667
+document component (leak-free),random,confident only,11,0.09663122649906022
+Murcko scaffold,physchem6,all eligible,0,0.5655838651728773
+Murcko scaffold,physchem6,all eligible,1,0.5605028815692086
+Murcko scaffold,physchem6,all eligible,2,0.5851330247305934
+Murcko scaffold,physchem6,all eligible,3,0.4896321694671468
+Murcko scaffold,physchem6,all eligible,4,0.4756315283007747
+Murcko scaffold,physchem6,all eligible,5,0.5400837425192262
+Murcko scaffold,physchem6,all eligible,6,0.575704701771064
+Murcko scaffold,physchem6,all eligible,7,0.48146373051796787
+Murcko scaffold,physchem6,all eligible,8,0.4866410834879701
+Murcko scaffold,physchem6,all eligible,9,0.57239553138771
+Murcko scaffold,physchem6,all eligible,10,0.5255266133067187
+Murcko scaffold,physchem6,all eligible,11,0.6055063324464495
+Murcko scaffold,physchem6,confident only,0,0.5605011294421572
+Murcko scaffold,physchem6,confident only,1,0.525227950028543
+Murcko scaffold,physchem6,confident only,2,0.5591783133025003
+Murcko scaffold,physchem6,confident only,3,0.4934525962188144
+Murcko scaffold,physchem6,confident only,4,0.5046276608102491
+Murcko scaffold,physchem6,confident only,5,0.49542370903432653
+Murcko scaffold,physchem6,confident only,6,0.5292987811469191
+Murcko scaffold,physchem6,confident only,7,0.43721606643250666
+Murcko scaffold,physchem6,confident only,8,0.4565917408131377
+Murcko scaffold,physchem6,confident only,9,0.5612377892184731
+Murcko scaffold,physchem6,confident only,10,0.5144122268077469
+Murcko scaffold,physchem6,confident only,11,0.6010350956749801
+Murcko scaffold,ErG,all eligible,0,0.7668930949090862
+Murcko scaffold,ErG,all eligible,1,0.7209906107349459
+Murcko scaffold,ErG,all eligible,2,0.7433208829965748
+Murcko scaffold,ErG,all eligible,3,0.7117256601648536
+Murcko scaffold,ErG,all eligible,4,0.7104981375265953
+Murcko scaffold,ErG,all eligible,5,0.7379916875383712
+Murcko scaffold,ErG,all eligible,6,0.7462830590229215
+Murcko scaffold,ErG,all eligible,7,0.7243906905268211
+Murcko scaffold,ErG,all eligible,8,0.7422578597375916
+Murcko scaffold,ErG,all eligible,9,0.7228463555689597
+Murcko scaffold,ErG,all eligible,10,0.7516562490209254
+Murcko scaffold,ErG,all eligible,11,0.7630243019017544
+Murcko scaffold,ErG,confident only,0,0.7924667040475578
+Murcko scaffold,ErG,confident only,1,0.742313975551
+Murcko scaffold,ErG,confident only,2,0.7876909296932342
+Murcko scaffold,ErG,confident only,3,0.7354624704145524
+Murcko scaffold,ErG,confident only,4,0.7598652152131273
+Murcko scaffold,ErG,confident only,5,0.7392004037652151
+Murcko scaffold,ErG,confident only,6,0.7871483180584964
+Murcko scaffold,ErG,confident only,7,0.7477441974666212
+Murcko scaffold,ErG,confident only,8,0.7782087665117225
+Murcko scaffold,ErG,confident only,9,0.7417434008926898
+Murcko scaffold,ErG,confident only,10,0.7812151721643558
+Murcko scaffold,ErG,confident only,11,0.7872969195883026
+Murcko scaffold,ECFP4,all eligible,0,0.78177297196914
+Murcko scaffold,ECFP4,all eligible,1,0.7546581291561538
+Murcko scaffold,ECFP4,all eligible,2,0.7638943602854948
+Murcko scaffold,ECFP4,all eligible,3,0.7563377293243132
+Murcko scaffold,ECFP4,all eligible,4,0.7418210612757689
+Murcko scaffold,ECFP4,all eligible,5,0.7523779752375596
+Murcko scaffold,ECFP4,all eligible,6,0.7794349942876169
+Murcko scaffold,ECFP4,all eligible,7,0.7579252234387994
+Murcko scaffold,ECFP4,all eligible,8,0.7734659387808998
+Murcko scaffold,ECFP4,all eligible,9,0.77524152576424
+Murcko scaffold,ECFP4,all eligible,10,0.7604517697741644
+Murcko scaffold,ECFP4,all eligible,11,0.7721689327692978
+Murcko scaffold,ECFP4,confident only,0,0.8436061847984312
+Murcko scaffold,ECFP4,confident only,1,0.813220850262492
+Murcko scaffold,ECFP4,confident only,2,0.8341646125160238
+Murcko scaffold,ECFP4,confident only,3,0.8125783787455899
+Murcko scaffold,ECFP4,confident only,4,0.8034538618838597
+Murcko scaffold,ECFP4,confident only,5,0.7794121336405304
+Murcko scaffold,ECFP4,confident only,6,0.8404003612487851
+Murcko scaffold,ECFP4,confident only,7,0.818949786643806
+Murcko scaffold,ECFP4,confident only,8,0.8275072400787727
+Murcko scaffold,ECFP4,confident only,9,0.8292223627403359
+Murcko scaffold,ECFP4,confident only,10,0.8270388090165894
+Murcko scaffold,ECFP4,confident only,11,0.8418174778968082
+Murcko scaffold,random,all eligible,0,0.13689504876785605
+Murcko scaffold,random,all eligible,1,0.13049986213760473
+Murcko scaffold,random,all eligible,2,0.15205619759230377
+Murcko scaffold,random,all eligible,3,0.13888328244252715
+Murcko scaffold,random,all eligible,4,0.1245944175465988
+Murcko scaffold,random,all eligible,5,0.1311398640262127
+Murcko scaffold,random,all eligible,6,0.12689469319253768
+Murcko scaffold,random,all eligible,7,0.1482910457522203
+Murcko scaffold,random,all eligible,8,0.12673127730506206
+Murcko scaffold,random,all eligible,9,0.15626917835731474
+Murcko scaffold,random,all eligible,10,0.13822267659299015
+Murcko scaffold,random,all eligible,11,0.14425837206032152
+Murcko scaffold,random,confident only,0,0.07184525032991881
+Murcko scaffold,random,confident only,1,0.09043694180204029
+Murcko scaffold,random,confident only,2,0.07432311791309129
+Murcko scaffold,random,confident only,3,0.0644257285136039
+Murcko scaffold,random,confident only,4,0.07020106107729918
+Murcko scaffold,random,confident only,5,0.08646762563439031
+Murcko scaffold,random,confident only,6,0.06872144401204186
+Murcko scaffold,random,confident only,7,0.10163876162903969
+Murcko scaffold,random,confident only,8,0.08066272143759572
+Murcko scaffold,random,confident only,9,0.07907989184300426
+Murcko scaffold,random,confident only,10,0.08856554194250667
+Murcko scaffold,random,confident only,11,0.09663122649906022

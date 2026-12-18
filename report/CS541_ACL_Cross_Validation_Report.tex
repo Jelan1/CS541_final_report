@@ -1,0 +1,121 @@
+\documentclass[11pt]{article}
+\usepackage[final]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{stfloats}
+\usepackage{flafter}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\dbltopfraction}{0.92}
+\renewcommand{\bottomfraction}{0.7}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\setcounter{dbltopnumber}{2}
+
+\title{Scaffold and Source-Paper Cross-Validation for CDK2 Selectivity Prediction}
+\author{Jelan Samatar \\
+  CS541}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+I compared three cross-validation splits for CDK2 selectivity prediction. The CV assigned 995 eligible compounds to folds and scored held-out predictions for 743 compounds with confident labels. With ECFP4, mean average precision (AP) was 0.823 for scaffold folds, 0.293 for assigned-paper folds, and 0.247 for linked-paper folds, versus 0.084 for random rankings. Among scored test compounds, 86.2\% in scaffold folds and 24.3\% in assigned-paper folds shared a source paper with training; linked-paper grouping excludes such overlap by construction. The AP gap cannot be assigned to overlap alone because group size and chemistry also differ. Scaffold CV favored ECFP4 over a reduced-graph fingerprint, but linked-paper CV did not resolve that difference. The linked-paper score better matches ranking compounds from new papers.
+\end{abstract}
+
+\section{Introduction}
+The goal was to rank compounds from new papers by their predicted preference for CDK2 over CDK1, two related cell-cycle kinases. Lower IC$_{50}$ indicates stronger inhibition within each assay. A positive label required at least 30-fold CDK2 preference and potency checks. The highest-ranked compounds would be candidates for follow-up assays.
+
+In this supervised-learning task, the classifier uses molecular fingerprints to predict selectivity labels derived from the paired assays. Cross-validation then asks how well that mapping carries over to the compounds held out: unfamiliar chemical cores under a scaffold split, or compounds from unseen papers under a paper split \citep{roberts2017}.
+
+The same issue arises in speech recognition: a test of new-speaker transcription should hold out entire speakers. Linked-paper folds do that for source papers, which may contain a chemical series and common assay choices.
+
+Of 1,438 compounds in the paired-assay corpus, 995 (133 positives) were eligible for fold assignment and training. Metrics use only 743 compounds with confident labels (57 positives); the other 252 can enter training folds. Predicting every scored compound as negative would give 92.3\% accuracy while finding no hits, so I used ranking metrics.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig/fig1_rules.pdf}
+  \caption{Five-fold assignments for seed 0 across 995 eligible compounds (left, center). Rows show test folds; colored cells are held out and columns are ordered by linked-paper group. Bars (right) show mean paper overlap among 743 scored test compounds across 12 runs. Linked-paper overlap is zero by construction.}
+  \label{fig:rules}
+\end{figure*}
+
+\section{Validation Splits}
+A random split can place close analogues in both training and test folds. Murcko-scaffold splitting keeps compounds with the same ring-and-linker core together \citep{bemis1996}. The intended use, however, is prediction for new papers. Half of the 186 assigned source papers contain multiple scaffolds, so a test scaffold may come from a paper that also contributes training compounds.
+
+The assigned-paper split gives each compound one source paper as its group. Eighty eligible compounds occur in more than one paper, so their other source papers may still contribute training compounds. The linked-paper split keeps papers connected by shared compounds in one fold, yielding 128 groups instead of 186. Comparing the rules shows the overlap left by the simpler split.
+
+\begin{table}[t]
+  \centering
+  \setlength{\tabcolsep}{3.2pt}
+  \small
+  \begin{tabular}{lcccccc}
+    \toprule
+    & \multicolumn{2}{c}{Scaffold} & \multicolumn{2}{c}{Assigned} & \multicolumn{2}{c}{Linked} \\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+    & AP & P@20 & AP & P@20 & AP & P@20 \\
+    \midrule
+    Six descriptors & .520 & .729 & .125 & .200 & .098 & .142 \\
+    ErG          & .765 & .946 & .276 & .279 & .276 & .200 \\
+    ECFP4        & .823 & 1.00 & .293 & .271 & .247 & .175 \\
+    Random       & .084 & .083 & .084 & .083 & .084 & .083 \\
+    \midrule
+    Overlap & \multicolumn{2}{c}{86.2\%} & \multicolumn{2}{c}{24.3\%} & \multicolumn{2}{c}{0.0\%} \\
+    Groups & \multicolumn{2}{c}{421} & \multicolumn{2}{c}{186} & \multicolumn{2}{c}{128} \\
+    \bottomrule
+  \end{tabular}
+  \caption{Mean AP and precision at 20 (P@20) on 743 confident-label compounds. Models trained on four folds drawn from 995 eligible compounds. Results average 12 grouped five-fold runs (200 random rankings). Group counts refer to all 995; overlap is the mean fraction of scored test compounds sharing a paper with any training compound.}
+  \label{tab:results}
+\end{table}
+\section{Data and Methods}
+Each molecule was represented by six physicochemical descriptors, an ErG reduced-graph fingerprint \citep{stiefl2006}, or a 2,048-bit ECFP4 fingerprint encoding local atom environments \citep{rogers2010}. For every representation and fold, I trained a 150-tree Extra Trees classifier \citep{geurts2006} with balanced class weights and lower weights for large chemotypes, keeping those settings fixed across grouping rules.
+
+Each rule assigned the 995 eligible compounds to five folds in 12 shuffled runs. For each fold, I trained on four and predicted the fifth. Metrics use held-out predictions from only the 743 compounds with confident labels. This protocol is repeated grouped five-fold CV rather than leave-one-group-out.
+
+With only 57 positives in the scored set, I used AP to summarize precision across the ranking and precision at $k$ to measure the hit fraction among the top $k$ compounds. I resampled groups in the saved out-of-fold rankings to estimate variation in mean AP across the 12 seeds. Across 200 random rankings, AP averaged 0.084 (2.5th--97.5th percentile: 0.065--0.116).
+
+To measure overlap, I counted scored test compounds with a source paper also represented among eligible training compounds, then averaged the fold proportions over the 12 runs.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig/fig2_result.pdf}
+  \caption{(a) ECFP4 AP: bars are 12-seed means, open circles are individual seeds, whiskers are 95\% group-bootstrap intervals, and the dashed line is the random-ranking mean. (b) AP against shared-paper overlap; markers denote ECFP4 (circles), ErG (squares), and six descriptors (triangles). The gray band covers the central 95\% of random rankings. (c) Out-of-fold precision at $k$ for scaffold and linked-paper splits; the dashed line shows random rankings.}
+  \label{fig:result}
+\end{figure*}
+
+\section{Results}
+
+\paragraph{Average precision by split.}
+With ECFP4, mean AP fell from 0.823 under scaffold grouping to 0.293 under assigned-paper grouping and 0.247 under linked-paper grouping (Figure~\ref{fig:result}a; Table~\ref{tab:results}). The scaffold and linked-paper means differ by 0.576, and their group-bootstrap intervals do not overlap. All three scores exceed the random-ranking mean of 0.084 for these compounds.
+
+\paragraph{Shared-paper overlap.}
+Among scored test compounds, 86.2\% in scaffold folds shared a paper with a training compound. The rate was 24.3\% in assigned-paper folds and zero by construction in linked-paper folds (Figure~\ref{fig:rules}). Scaffold AP was higher for all three representations, but it did not track overlap uniformly: ErG gave the same rounded AP (0.276) with either paper split, and six descriptors under linked-paper grouping reached only 0.098, within the random-ranking interval of 0.065 to 0.116 (Figure~\ref{fig:result}b).
+
+\paragraph{Fingerprint comparison.}
+Scaffold CV placed ECFP4 ahead of ErG by 0.055 AP (95\% paired interval: 0.012 to 0.105). Under assigned-paper grouping, the difference was 0.023 ($-0.047$ to 0.119); under linked-paper grouping, it was $-0.020$ ($-0.098$ to 0.069; Figure~\ref{fig:decision}). Both paper-split intervals include zero. The scaffold split therefore supports a fingerprint choice that the new-paper test does not.
+
+\paragraph{Precision at 20.}
+Among the top 20 held-out predictions, scaffold CV averaged 20 positives and linked-paper CV averaged 3.5, compared with 1.7 for random rankings (Figure~\ref{fig:result}c). These counts come from retrospective rankings.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{fig/fig3_decision.pdf}
+  \caption{ECFP4 minus ErG AP differences with 95\% paired group-bootstrap intervals. Both fingerprints were scored on each resampled group set; only the scaffold interval excludes zero.}
+  \label{fig:decision}
+\end{figure}
+
+
+
+\section{Discussion}
+Linked-paper CV is the closer retrospective test for screening compounds from new publications. Scaffold folds can put compounds from one paper in training and test; those compounds may share a series or assay conditions even though paper identity is not a model feature. The AP gap cannot be assigned to this overlap alone because fold size and chemical composition also change. The split affects model selection as well: ECFP4 leads under scaffold CV, while its advantage over ErG remains unresolved with paper folds. I would therefore use linked-paper AP as the main estimate for new-paper screening and report scaffold AP separately as the new-scaffold estimate. Prospective assays are still needed to confirm ranked hits.
+
+\section*{Limitations}
+Only one corpus, label rule, and classifier family were tested. The 12 seeds reshuffle the same compounds rather than represent independent datasets. Bootstrap intervals describe variation in saved out-of-fold rankings, not performance after training on future papers. The 252 lower-confidence compounds can enter training but not scoring; only 57 scored compounds are positive. No prospective assays were performed.
+
+\bibliography{references}
+\end{document}
